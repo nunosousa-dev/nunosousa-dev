@@ -83,13 +83,13 @@ Dates are from LinkedIn, last checked in October 2026. The credential links have
 Updated daily from my public GitHub activity.
 
 <!-- PROFILE:START -->
-**12 public repositories** · Last updated: **2026-12-02 04:42 UTC**
+**12 public repositories** · Last updated: **2026-12-04 16:06 UTC**
 
 | Date (UTC) | Activity |
 | :--- | :--- |
-| 2026-11-23 | Pushed code to [nunosousa-dev/secret-santa](https://github.com/nunosousa-dev/secret-santa) |
-| 2026-11-23 | Created a repository or ref in [nunosousa-dev/homelab](https://github.com/nunosousa-dev/homelab) |
-| 2026-11-23 | Created a repository or ref in [nunosousa-dev/secret-santa](https://github.com/nunosousa-dev/secret-santa) |
+| 2026-12-02 | Created a repository or ref in [nunosousa-dev/secret-santa](https://github.com/nunosousa-dev/secret-santa) |
+| 2026-12-03 | Updated a pull request in [nunosousa-dev/homelab](https://github.com/nunosousa-dev/homelab) |
+| 2026-12-02 | Created a repository or ref in [nunosousa-dev/homelab](https://github.com/nunosousa-dev/homelab) |
 
 [More on GitHub](https://github.com/nunosousa-dev?tab=overview)
 · [Refresh workflow](https://github.com/nunosousa-dev/nunosousa-dev/actions/workflows/profile.yml)
